@@ -1282,6 +1282,34 @@
       "expected_name": ""
     },
     {
+      "ontology": "DCTERMS",
+      "lookup_string": "dcterms:bibliographicCitation",
+      "should_succeed": true,
+      "expected_id": "dcterms:bibliographicCitation",
+      "expected_name": "Bibliographic Citation"
+    },
+    {
+      "ontology": "DCTERMS",
+      "lookup_string": "dcterms:Bibliographic Citation",
+      "should_succeed": true,
+      "expected_id": "dcterms:bibliographicCitation",
+      "expected_name": "Bibliographic Citation"
+    },
+    {
+      "ontology": "DCTERMS",
+      "lookup_string": "dct:bibliographicCitation",
+      "should_succeed": true,
+      "expected_id": "dcterms:bibliographicCitation",
+      "expected_name": "Bibliographic Citation"
+    },
+    {
+      "ontology": "DCTERMS",
+      "lookup_string": "dcterms:NoSuchDcmiTerm",
+      "should_succeed": false,
+      "expected_id": "",
+      "expected_name": ""
+    },
+    {
       "ontology": "PROV",
       "lookup_string": "prov:wasDerivedFrom",
       "should_succeed": true,
