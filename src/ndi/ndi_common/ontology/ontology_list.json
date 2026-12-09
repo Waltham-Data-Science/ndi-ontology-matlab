@@ -99,6 +99,9 @@
     {"prefix": "SIO", "ontology_name": "SIO"},
     {"prefix": "UO", "ontology_name": "UO"},
     {"prefix": "prov", "ontology_name": "PROV"},
+    {"prefix": "dcterms", "ontology_name": "DCTERMS"},
+    {"prefix": "dct", "ontology_name": "DCTERMS"},
+    {"prefix": "dcat", "ontology_name": "DCAT"},
     {"prefix": "owl", "ontology_name": "OWL"},
     {"prefix": "AFO", "ontology_name": "AFO"},
     {"prefix": "CMO", "ontology_name": "CMO"},
@@ -304,6 +307,16 @@
     {
       "name": "PROV",
       "homepage": "https://www.w3.org/TR/prov-o/",
+      "api_url": null
+    },
+    {
+      "name": "DCAT",
+      "homepage": "https://www.w3.org/TR/vocab-dcat-3/",
+      "api_url": null
+    },
+    {
+      "name": "DCTERMS",
+      "homepage": "https://www.dublincore.org/specifications/dublin-core/dcmi-terms/",
       "api_url": null
     },
     {

@@ -506,6 +506,13 @@
     },
     {
       "ontology": "schema",
+      "lookup_string": "schema:releaseNotes",
+      "should_succeed": true,
+      "expected_id": "schema:releaseNotes",
+      "expected_name": "releaseNotes"
+    },
+    {
+      "ontology": "schema",
       "lookup_string": "schema:isPartOf",
       "should_succeed": true,
       "expected_id": "schema:isPartOf",
@@ -1277,6 +1284,55 @@
     {
       "ontology": "UO",
       "lookup_string": "UO:NoSuchUnit",
+      "should_succeed": false,
+      "expected_id": "",
+      "expected_name": ""
+    },
+    {
+      "ontology": "DCAT",
+      "lookup_string": "dcat:contactPoint",
+      "should_succeed": true,
+      "expected_id": "dcat:contactPoint",
+      "expected_name": "contact point"
+    },
+    {
+      "ontology": "DCAT",
+      "lookup_string": "dcat:contact point",
+      "should_succeed": true,
+      "expected_id": "dcat:contactPoint",
+      "expected_name": "contact point"
+    },
+    {
+      "ontology": "DCAT",
+      "lookup_string": "dcat:NoSuchDcatTerm",
+      "should_succeed": false,
+      "expected_id": "",
+      "expected_name": ""
+    },
+    {
+      "ontology": "DCTERMS",
+      "lookup_string": "dcterms:bibliographicCitation",
+      "should_succeed": true,
+      "expected_id": "dcterms:bibliographicCitation",
+      "expected_name": "Bibliographic Citation"
+    },
+    {
+      "ontology": "DCTERMS",
+      "lookup_string": "dcterms:Bibliographic Citation",
+      "should_succeed": true,
+      "expected_id": "dcterms:bibliographicCitation",
+      "expected_name": "Bibliographic Citation"
+    },
+    {
+      "ontology": "DCTERMS",
+      "lookup_string": "dct:bibliographicCitation",
+      "should_succeed": true,
+      "expected_id": "dcterms:bibliographicCitation",
+      "expected_name": "Bibliographic Citation"
+    },
+    {
+      "ontology": "DCTERMS",
+      "lookup_string": "dcterms:NoSuchDcmiTerm",
       "should_succeed": false,
       "expected_id": "",
       "expected_name": ""
