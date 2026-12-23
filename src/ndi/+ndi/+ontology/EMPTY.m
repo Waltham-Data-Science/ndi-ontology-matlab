@@ -9,8 +9,14 @@ classdef EMPTY < ndi.ontology
         % The V2 branch (created from main, 2026-10-21) collects the terms
         % of the NDI V2 work until every V2 branch merges to main, so a term
         % minted for V2 is on V2 before it is on main (Jess Haley).
-        OWL_URL_V2_EDIT = 'https://raw.githubusercontent.com/Waltham-Data-Science/empty-ontology/V2/src/ontology/empty-edit.owl';
+        % Until V2 merges to main, empty-ontology's release workflow builds
+        % V2's published files and tags pre-releases from V2, so V2's
+        % released empty-base.owl is read before V2's source file (Jess
+        % Haley, 2026-12-21, [the ontology releases from V2 until V2
+        % merges]); the source file stays as the fallback for a term
+        % accepted but not yet released.
         OWL_URL_V2 = 'https://raw.githubusercontent.com/Waltham-Data-Science/empty-ontology/V2/empty-base.owl';
+        OWL_URL_V2_EDIT = 'https://raw.githubusercontent.com/Waltham-Data-Science/empty-ontology/V2/src/ontology/empty-edit.owl';
         OWL_URL_DEV = 'https://raw.githubusercontent.com/Waltham-Data-Science/empty-ontology/development/src/ontology/empty-edit.owl';
     end
 
@@ -22,8 +28,9 @@ classdef EMPTY < ndi.ontology
         function [id, name, definition, synonyms] = lookupTermOrID(obj, term_or_id_or_name_fragment)
             % lookupTermOrID - Search main, then V2, then development.
             %   main's released empty-base.owl first; then the V2 branch's
-            %   edit file and its empty-base.owl (V2 terms are minted in the
-            %   edit file and released later); then development's edit file.
+            %   released empty-base.owl, then V2's edit file (V2 terms are
+            %   minted in the edit file and released from V2 later); then
+            %   development's edit file.
             %   A source that does not exist (HTTP 404) is skipped.
             options = weboptions('Timeout', 30, 'ContentType', 'text');
             [id, name, definition, synonyms] = obj.lookupFromSources( ...
@@ -68,8 +75,8 @@ classdef EMPTY < ndi.ontology
     methods (Static)
         function urls = sourceUrls()
             % sourceUrls - The OWL files EMPTY lookups read, in order.
-            urls = {ndi.ontology.EMPTY.OWL_URL_MAIN, ndi.ontology.EMPTY.OWL_URL_V2_EDIT, ...
-                ndi.ontology.EMPTY.OWL_URL_V2, ndi.ontology.EMPTY.OWL_URL_DEV};
+            urls = {ndi.ontology.EMPTY.OWL_URL_MAIN, ndi.ontology.EMPTY.OWL_URL_V2, ...
+                ndi.ontology.EMPTY.OWL_URL_V2_EDIT, ndi.ontology.EMPTY.OWL_URL_DEV};
         end
     end
 
