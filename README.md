@@ -44,6 +44,7 @@ This package is part of the [NDI (Neuroscience Data Interface)](https://ndi.vhla
 | `AFO` | [Allotrope Foundation Ontology](https://www.allotrope.org) (served by [OLS4](https://www.ebi.ac.uk/ols4/ontologies/afo)), e.g. `AFO:AFR_0001158` (acquisition time); the IRI namespace is chosen by the ID prefix (`AFR_` -> `result#`, `AFE_` -> `equipment#`, ...) |
 | `CMO` | [Clinical Measurement Ontology](http://obofoundry.org/ontology/cmo.html), e.g. `CMO:0001044` (percent of time spent in voluntary immobility) |
 | `MMO` | [Measurement Method Ontology](http://obofoundry.org/ontology/mmo.html), e.g. `MMO:0000572` (contextual fear conditioning test) |
+| `NBO` | [Neuro Behavior Ontology](http://obofoundry.org/ontology/nbo.html), e.g. `NBO:0000444` (eye movement) |
 
 ## Key Concepts: ID (Node) vs. Name (Label)
 
@@ -154,7 +155,7 @@ src/ndi/
       InterLex.m, OM.m, PATO.m, PubChem.m, RRID.m, SchemaOrg.m, SPDX.m, Wikidata.m,
       SNOMED.m, SNOMEDCT.m, STATO.m, Uberon.m, WormBase.m,
       RO.m, BFO.m, COB.m, XCO.m, BAO.m, GO.m, ENVO.m, SIO.m, UO.m,
-      PROV.m, DCTERMS.m, DCAT.m, OWL.m, AFO.m, CMO.m, MMO.m
+      PROV.m, DCTERMS.m, DCAT.m, OWL.m, AFO.m, CMO.m, MMO.m, NBO.m
     +common/
       PathConstants.m       % Path constants
     +fun/
