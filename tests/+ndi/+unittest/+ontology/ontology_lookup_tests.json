@@ -1476,6 +1476,34 @@
       "should_succeed": false,
       "expected_id": "",
       "expected_name": ""
+    },
+    {
+      "ontology": "NBO",
+      "lookup_string": "NBO:0000444",
+      "should_succeed": true,
+      "expected_id": "NBO:0000444",
+      "expected_name": "eye movement"
+    },
+    {
+      "ontology": "NBO",
+      "lookup_string": "NBO:0000313",
+      "should_succeed": true,
+      "expected_id": "NBO:0000313",
+      "expected_name": "behavior process"
+    },
+    {
+      "ontology": "NBO",
+      "lookup_string": "NBO:eye movement",
+      "should_succeed": true,
+      "expected_id": "NBO:0000444",
+      "expected_name": "eye movement"
+    },
+    {
+      "ontology": "NBO",
+      "lookup_string": "NBO:NoSuchBehavior",
+      "should_succeed": false,
+      "expected_id": "",
+      "expected_name": ""
     }
   ]
 }

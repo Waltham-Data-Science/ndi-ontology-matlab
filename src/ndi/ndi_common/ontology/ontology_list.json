@@ -105,7 +105,8 @@
     {"prefix": "owl", "ontology_name": "OWL"},
     {"prefix": "AFO", "ontology_name": "AFO"},
     {"prefix": "CMO", "ontology_name": "CMO"},
-    {"prefix": "MMO", "ontology_name": "MMO"}
+    {"prefix": "MMO", "ontology_name": "MMO"},
+    {"prefix": "NBO", "ontology_name": "NBO"}
   ],
   "Ontologies": [
     {
@@ -338,6 +339,11 @@
       "name": "MMO",
       "homepage": "http://obofoundry.org/ontology/mmo.html",
       "api_url": "https://www.ebi.ac.uk/ols4/api/ontologies/mmo"
+    },
+    {
+      "name": "NBO",
+      "homepage": "http://obofoundry.org/ontology/nbo.html",
+      "api_url": "https://www.ebi.ac.uk/ols4/api/ontologies/nbo"
     }
   ]
 }
