@@ -1504,6 +1504,300 @@
       "should_succeed": false,
       "expected_id": "",
       "expected_name": ""
+    },
+    {
+      "ontology": "EMAPA",
+      "lookup_string": "EMAPA:16894",
+      "should_succeed": true,
+      "expected_id": "EMAPA:16894",
+      "expected_name": "brain"
+    },
+    {
+      "ontology": "EMAPA",
+      "lookup_string": "EMAPA:brain",
+      "should_succeed": true,
+      "expected_id": "EMAPA:16894",
+      "expected_name": "brain"
+    },
+    {
+      "ontology": "EMAPA",
+      "lookup_string": "EMAPA:NoSuchStructure",
+      "should_succeed": false,
+      "expected_id": "",
+      "expected_name": ""
+    },
+    {
+      "ontology": "FBbi",
+      "lookup_string": "FBbi:00000254",
+      "should_succeed": true,
+      "expected_id": "FBbi:00000254",
+      "expected_name": "two-photon laser scanning microscopy"
+    },
+    {
+      "ontology": "FBbi",
+      "lookup_string": "FBbi:00000369",
+      "should_succeed": true,
+      "expected_id": "FBbi:00000369",
+      "expected_name": "selective plane illumination fluorescence microscopy"
+    },
+    {
+      "ontology": "FBbi",
+      "lookup_string": "FBbi:two-photon laser scanning microscopy",
+      "should_succeed": true,
+      "expected_id": "FBbi:00000254",
+      "expected_name": "two-photon laser scanning microscopy"
+    },
+    {
+      "ontology": "FBbi",
+      "lookup_string": "FBbi:NoSuchMethod",
+      "should_succeed": false,
+      "expected_id": "",
+      "expected_name": ""
+    },
+    {
+      "ontology": "FBdv",
+      "lookup_string": "FBdv:00005336",
+      "should_succeed": true,
+      "expected_id": "FBdv:00005336",
+      "expected_name": "larval stage"
+    },
+    {
+      "ontology": "FBdv",
+      "lookup_string": "FBdv:NoSuchStage",
+      "should_succeed": false,
+      "expected_id": "",
+      "expected_name": ""
+    },
+    {
+      "ontology": "GENEPIO",
+      "lookup_string": "GENEPIO:0000096",
+      "should_succeed": true,
+      "expected_id": "GENEPIO:0000096",
+      "expected_name": "genome annotation source"
+    },
+    {
+      "ontology": "GENEPIO",
+      "lookup_string": "GENEPIO:NoSuchThing",
+      "should_succeed": false,
+      "expected_id": "",
+      "expected_name": ""
+    },
+    {
+      "ontology": "WBbt",
+      "lookup_string": "WBbt:0003679",
+      "should_succeed": true,
+      "expected_id": "WBbt:0003679",
+      "expected_name": "neuron"
+    },
+    {
+      "ontology": "WBbt",
+      "lookup_string": "WBbt:neuron",
+      "should_succeed": true,
+      "expected_id": "WBbt:0003679",
+      "expected_name": "neuron"
+    },
+    {
+      "ontology": "WBbt",
+      "lookup_string": "WBbt:NoSuchCell",
+      "should_succeed": false,
+      "expected_id": "",
+      "expected_name": ""
+    },
+    {
+      "ontology": "WBPhenotype",
+      "lookup_string": "WBPhenotype:0000643",
+      "should_succeed": true,
+      "expected_id": "WBPhenotype:0000643",
+      "expected_name": "locomotion variant"
+    },
+    {
+      "ontology": "WBPhenotype",
+      "lookup_string": "WBPhenotype:locomotion variant",
+      "should_succeed": true,
+      "expected_id": "WBPhenotype:0000643",
+      "expected_name": "locomotion variant"
+    },
+    {
+      "ontology": "WBPhenotype",
+      "lookup_string": "WBPhenotype:NoSuchPhenotype",
+      "should_succeed": false,
+      "expected_id": "",
+      "expected_name": ""
+    },
+    {
+      "ontology": "DOI",
+      "lookup_string": "doi:10.63884/ndic.2026.xmftdifb",
+      "should_succeed": true,
+      "expected_id": "doi:10.63884/ndic.2026.xmftdifb",
+      "expected_name": "Dataset: Construction and Implementation of Carbon Fiber Microelectrode Arrays for Chronic and Acute In Vivo Recordings"
+    },
+    {
+      "ontology": "DOI",
+      "lookup_string": "doi:10.9999/no.such.doi",
+      "should_succeed": false,
+      "expected_id": "",
+      "expected_name": ""
+    },
+    {
+      "ontology": "DOI",
+      "lookup_string": "doi:a title is not a DOI",
+      "should_succeed": false,
+      "expected_id": "",
+      "expected_name": ""
+    },
+    {
+      "ontology": "PubMed",
+      "lookup_string": "PMID:9843370",
+      "should_succeed": true,
+      "expected_id": "PMID:9843370",
+      "expected_name": "Stability of trimeric OmpF porin: the contributions of the latching loop L2."
+    },
+    {
+      "ontology": "PubMed",
+      "lookup_string": "pubmed:9843370",
+      "should_succeed": true,
+      "expected_id": "PMID:9843370",
+      "expected_name": "Stability of trimeric OmpF porin: the contributions of the latching loop L2."
+    },
+    {
+      "ontology": "PubMed",
+      "lookup_string": "PMID:not a pmid",
+      "should_succeed": false,
+      "expected_id": "",
+      "expected_name": ""
+    },
+    {
+      "ontology": "PMC",
+      "lookup_string": "PMCID:PMC3159421",
+      "should_succeed": true,
+      "expected_id": "PMCID:PMC3159421",
+      "expected_name": "JATSPack and JATSPAN, a packaging format and infrastructure for the NLM/NISO Journal Archiving Tag Suite (JATS)."
+    },
+    {
+      "ontology": "PMC",
+      "lookup_string": "pmc:3159421",
+      "should_succeed": true,
+      "expected_id": "PMCID:PMC3159421",
+      "expected_name": "JATSPack and JATSPAN, a packaging format and infrastructure for the NLM/NISO Journal Archiving Tag Suite (JATS)."
+    },
+    {
+      "ontology": "ORCID",
+      "lookup_string": "ORCID:0000-0002-1825-0097",
+      "should_succeed": true,
+      "expected_id": "ORCID:0000-0002-1825-0097",
+      "expected_name": "Josiah Carberry"
+    },
+    {
+      "ontology": "ORCID",
+      "lookup_string": "ORCID:Josiah Carberry",
+      "should_succeed": false,
+      "expected_id": "",
+      "expected_name": ""
+    },
+    {
+      "ontology": "ROR",
+      "lookup_string": "ROR:05abbep66",
+      "should_succeed": true,
+      "expected_id": "ROR:05abbep66",
+      "expected_name": "Brandeis University"
+    },
+    {
+      "ontology": "ROR",
+      "lookup_string": "ROR:Brandeis University",
+      "should_succeed": true,
+      "expected_id": "ROR:05abbep66",
+      "expected_name": "Brandeis University"
+    },
+    {
+      "ontology": "ROR",
+      "lookup_string": "ROR:0zzzzzz00",
+      "should_succeed": false,
+      "expected_id": "",
+      "expected_name": ""
+    },
+    {
+      "ontology": "SWH",
+      "lookup_string": "swh:1:dir:d198bc9d7a6bcf6db04f476d29314f157507d505;origin=https://github.com/torvalds/linux/",
+      "should_succeed": true,
+      "expected_id": "swh:1:dir:d198bc9d7a6bcf6db04f476d29314f157507d505;origin=https://github.com/torvalds/linux/",
+      "expected_name": "https://github.com/torvalds/linux/"
+    },
+    {
+      "ontology": "SWH",
+      "lookup_string": "swh:1:rev:0000000000000000000000000000000000000000",
+      "should_succeed": false,
+      "expected_id": "",
+      "expected_name": ""
+    },
+    {
+      "ontology": "AllenCCFv3",
+      "lookup_string": "allen_ccf_v3:385",
+      "should_succeed": true,
+      "expected_id": "allen_ccf_v3:385",
+      "expected_name": "Primary visual area"
+    },
+    {
+      "ontology": "AllenCCFv3",
+      "lookup_string": "allen_ccf_v3:primary visual area",
+      "should_succeed": true,
+      "expected_id": "allen_ccf_v3:385",
+      "expected_name": "Primary visual area"
+    },
+    {
+      "ontology": "AllenCCFv3",
+      "lookup_string": "allen_ccf_v3:VISp",
+      "should_succeed": true,
+      "expected_id": "allen_ccf_v3:385",
+      "expected_name": "Primary visual area"
+    },
+    {
+      "ontology": "AllenCCFv3",
+      "lookup_string": "allen_ccf_v3:12345",
+      "should_succeed": false,
+      "expected_id": "",
+      "expected_name": ""
+    },
+    {
+      "ontology": "OpenMINDS",
+      "lookup_string": "openminds:technique/calciumImaging",
+      "should_succeed": true,
+      "expected_id": "openminds:technique/calciumImaging",
+      "expected_name": "calcium imaging"
+    },
+    {
+      "ontology": "OpenMINDS",
+      "lookup_string": "openminds:species/musMusculus",
+      "should_succeed": true,
+      "expected_id": "openminds:species/musMusculus",
+      "expected_name": "Mus musculus"
+    },
+    {
+      "ontology": "OpenMINDS",
+      "lookup_string": "openminds:contentTypes/application_vnd.spike2.sonpy.son",
+      "should_succeed": true,
+      "expected_id": "openminds:contentTypes/application_vnd.spike2.sonpy.son",
+      "expected_name": "application/vnd.spike2.sonpy.son"
+    },
+    {
+      "ontology": "OpenMINDS",
+      "lookup_string": "openminds:technique/noSuchTechnique",
+      "should_succeed": false,
+      "expected_id": "",
+      "expected_name": ""
+    },
+    {
+      "ontology": "NDICloud",
+      "lookup_string": "ndicloud:668b0539f13096e04f1feccd",
+      "should_succeed": true,
+      "expected_id": "ndicloud:668b0539f13096e04f1feccd",
+      "expected_name": "Dataset: Construction and Implementation of Carbon Fiber Microelectrode Arrays for Chronic and Acute In Vivo Recordings"
+    },
+    {
+      "ontology": "NDICloud",
+      "lookup_string": "ndicloud:000000000000000000000000",
+      "should_succeed": false,
+      "expected_id": "",
+      "expected_name": ""
     }
   ]
 }

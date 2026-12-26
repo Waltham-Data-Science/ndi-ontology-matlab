@@ -45,6 +45,21 @@ This package is part of the [NDI (Neuroscience Data Interface)](https://ndi.vhla
 | `CMO` | [Clinical Measurement Ontology](http://obofoundry.org/ontology/cmo.html), e.g. `CMO:0001044` (percent of time spent in voluntary immobility) |
 | `MMO` | [Measurement Method Ontology](http://obofoundry.org/ontology/mmo.html), e.g. `MMO:0000572` (contextual fear conditioning test) |
 | `NBO` | [Neuro Behavior Ontology](http://obofoundry.org/ontology/nbo.html), e.g. `NBO:0000444` (eye movement) |
+| `EMAPA` | [Mouse Developmental Anatomy Ontology](http://obofoundry.org/ontology/emapa.html) (OLS4), e.g. `EMAPA:16894` (brain) |
+| `FBbi` | [Biological Imaging Methods Ontology](http://obofoundry.org/ontology/fbbi.html) (OLS4), e.g. `FBbi:00000254` (two-photon laser scanning microscopy) |
+| `FBdv` | [Drosophila Development Ontology](http://obofoundry.org/ontology/fbdv.html) (OLS4), e.g. `FBdv:00005336` (larval stage) |
+| `GENEPIO` | [Genomic Epidemiology Ontology](http://obofoundry.org/ontology/genepio.html) (OLS4), e.g. `GENEPIO:0000096` (genome annotation source) |
+| `WBbt` | [C. elegans Gross Anatomy Ontology](http://obofoundry.org/ontology/wbbt.html) (OLS4), e.g. `WBbt:0003679` (neuron) |
+| `WBPhenotype` | [C. elegans Phenotype Ontology](http://obofoundry.org/ontology/wbphenotype.html) (OLS4), e.g. `WBPhenotype:0000643` (locomotion variant) |
+| `doi` | [Digital Object Identifiers](https://www.doi.org), read by content negotiation at `https://doi.org/` (CSL JSON). Name: the title; definition: a short citation (authors, year, venue). IDs only |
+| `PMID` / `pubmed` | [PubMed](https://pubmed.ncbi.nlm.nih.gov), via NCBI E-utilities `esummary`. Name: the title; definition: a short citation; synonyms: the article's DOI and PMCID. IDs only |
+| `PMCID` / `pmc` | [PubMed Central](https://pmc.ncbi.nlm.nih.gov), e.g. `PMCID:PMC3159421`, via E-utilities `esummary` (db=pmc). As PMID. IDs only |
+| `ORCID` | [ORCID](https://orcid.org) iDs, via the public API (`pub.orcid.org/v3.0`). Name: the person's public name. IDs only |
+| `ROR` | [Research Organization Registry](https://ror.org), via the ROR API v2. Name: the organisation's display name (ID or exact name) |
+| `swh` | [Software Heritage](https://www.softwareheritage.org) identifiers (SWHIDs), checked with the resolve API. Name: the `;origin=` qualifier, else the core SWHID. IDs only |
+| `allen_ccf_v3` | [Allen Mouse Brain CCF v3](https://atlas.brain-map.org) structures (structure graph 1), e.g. `allen_ccf_v3:385` (Primary visual area), via the Allen Brain Atlas API (ID, name or acronym) |
+| `openminds` | [openMINDS](https://openminds.om-i.org) controlled-term instances, e.g. `openminds:technique/calciumImaging`, read from the instance's JSON-LD file in [openMINDS_instances](https://github.com/openMetadataInitiative/openMINDS_instances). IDs only |
+| `ndicloud` | [NDI Cloud](https://www.ndi-cloud.com) published datasets, e.g. `ndicloud:668b0539f13096e04f1feccd`, via the NDI Cloud API without signing in. Name: the dataset name; definition: a short citation. IDs only |
 
 ## Key Concepts: ID (Node) vs. Name (Label)
 
