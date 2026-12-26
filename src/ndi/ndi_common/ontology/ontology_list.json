@@ -106,7 +106,24 @@
     {"prefix": "AFO", "ontology_name": "AFO"},
     {"prefix": "CMO", "ontology_name": "CMO"},
     {"prefix": "MMO", "ontology_name": "MMO"},
-    {"prefix": "NBO", "ontology_name": "NBO"}
+    {"prefix": "NBO", "ontology_name": "NBO"},
+    {"prefix": "EMAPA", "ontology_name": "EMAPA"},
+    {"prefix": "FBbi", "ontology_name": "FBbi"},
+    {"prefix": "FBdv", "ontology_name": "FBdv"},
+    {"prefix": "GENEPIO", "ontology_name": "GENEPIO"},
+    {"prefix": "WBbt", "ontology_name": "WBbt"},
+    {"prefix": "WBPhenotype", "ontology_name": "WBPhenotype"},
+    {"prefix": "doi", "ontology_name": "DOI"},
+    {"prefix": "PMID", "ontology_name": "PubMed"},
+    {"prefix": "pubmed", "ontology_name": "PubMed"},
+    {"prefix": "PMCID", "ontology_name": "PMC"},
+    {"prefix": "pmc", "ontology_name": "PMC"},
+    {"prefix": "ORCID", "ontology_name": "ORCID"},
+    {"prefix": "ROR", "ontology_name": "ROR"},
+    {"prefix": "swh", "ontology_name": "SWH"},
+    {"prefix": "allen_ccf_v3", "ontology_name": "AllenCCFv3"},
+    {"prefix": "openminds", "ontology_name": "OpenMINDS"},
+    {"prefix": "ndicloud", "ontology_name": "NDICloud"}
   ],
   "Ontologies": [
     {
@@ -344,6 +361,81 @@
       "name": "NBO",
       "homepage": "http://obofoundry.org/ontology/nbo.html",
       "api_url": "https://www.ebi.ac.uk/ols4/api/ontologies/nbo"
+    },
+    {
+      "name": "EMAPA",
+      "homepage": "http://obofoundry.org/ontology/emapa.html",
+      "api_url": "https://www.ebi.ac.uk/ols4/api/ontologies/emapa"
+    },
+    {
+      "name": "FBbi",
+      "homepage": "http://obofoundry.org/ontology/fbbi.html",
+      "api_url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbbi"
+    },
+    {
+      "name": "FBdv",
+      "homepage": "http://obofoundry.org/ontology/fbdv.html",
+      "api_url": "https://www.ebi.ac.uk/ols4/api/ontologies/fbdv"
+    },
+    {
+      "name": "GENEPIO",
+      "homepage": "http://obofoundry.org/ontology/genepio.html",
+      "api_url": "https://www.ebi.ac.uk/ols4/api/ontologies/genepio"
+    },
+    {
+      "name": "WBbt",
+      "homepage": "http://obofoundry.org/ontology/wbbt.html",
+      "api_url": "https://www.ebi.ac.uk/ols4/api/ontologies/wbbt"
+    },
+    {
+      "name": "WBPhenotype",
+      "homepage": "http://obofoundry.org/ontology/wbphenotype.html",
+      "api_url": "https://www.ebi.ac.uk/ols4/api/ontologies/wbphenotype"
+    },
+    {
+      "name": "DOI",
+      "homepage": "https://www.doi.org",
+      "api_url": "https://doi.org/"
+    },
+    {
+      "name": "PubMed",
+      "homepage": "https://pubmed.ncbi.nlm.nih.gov",
+      "api_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
+    },
+    {
+      "name": "PMC",
+      "homepage": "https://pmc.ncbi.nlm.nih.gov",
+      "api_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
+    },
+    {
+      "name": "ORCID",
+      "homepage": "https://orcid.org",
+      "api_url": "https://pub.orcid.org/v3.0/"
+    },
+    {
+      "name": "ROR",
+      "homepage": "https://ror.org",
+      "api_url": "https://api.ror.org/v2/"
+    },
+    {
+      "name": "SWH",
+      "homepage": "https://www.softwareheritage.org",
+      "api_url": "https://archive.softwareheritage.org/api/1/"
+    },
+    {
+      "name": "AllenCCFv3",
+      "homepage": "https://atlas.brain-map.org",
+      "api_url": "https://api.brain-map.org/api/v2/"
+    },
+    {
+      "name": "OpenMINDS",
+      "homepage": "https://openminds.om-i.org",
+      "api_url": "https://raw.githubusercontent.com/openMetadataInitiative/openMINDS_instances/3750716764b9bec786c163be13b01570cf39500b/instances/latest/"
+    },
+    {
+      "name": "NDICloud",
+      "homepage": "https://www.ndi-cloud.com",
+      "api_url": "https://api.ndi-cloud.com/v1/"
     }
   ]
 }
