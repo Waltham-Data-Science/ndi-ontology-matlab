@@ -56,10 +56,10 @@ This package is part of the [NDI (Neuroscience Data Interface)](https://ndi.vhla
 | `PMCID` / `pmc` | [PubMed Central](https://pmc.ncbi.nlm.nih.gov), e.g. `PMCID:PMC3159421`, via E-utilities `esummary` (db=pmc). As PMID. IDs only |
 | `ORCID` | [ORCID](https://orcid.org) iDs, via the public API (`pub.orcid.org/v3.0`). Name: the person's public name. IDs only |
 | `ROR` | [Research Organization Registry](https://ror.org), via the ROR API v2. Name: the organisation's display name (ID or exact name) |
-| `swh` | [Software Heritage](https://www.softwareheritage.org) identifiers (SWHIDs), checked with the resolve API. Name: the `;origin=` qualifier, else the core SWHID. IDs only |
+| `swh` | [Software Heritage](https://www.softwareheritage.org) identifiers (SWHIDs), checked with the resolve API. Name: the `;origin=` qualifier, else the core SWHID (so store the qualified SWHID). IDs only |
 | `allen_ccf_v3` | [Allen Mouse Brain CCF v3](https://atlas.brain-map.org) structures (structure graph 1), e.g. `allen_ccf_v3:385` (Primary visual area), via the Allen Brain Atlas API (ID, name or acronym) |
-| `openminds` | [openMINDS](https://openminds.om-i.org) controlled-term instances, e.g. `openminds:technique/calciumImaging`, read from the instance's JSON-LD file in [openMINDS_instances](https://github.com/openMetadataInitiative/openMINDS_instances). IDs only |
-| `ndicloud` | [NDI Cloud](https://www.ndi-cloud.com) published datasets, e.g. `ndicloud:668b0539f13096e04f1feccd`, via the NDI Cloud API without signing in. Name: the dataset name; definition: a short citation. IDs only |
+| `openminds` | [openMINDS](https://openminds.om-i.org) controlled-term instances, e.g. `openminds:technique/calciumImaging`, read from the instance's JSON-LD file in [openMINDS_instances](https://github.com/openMetadataInitiative/openMINDS_instances) at commit 3750716 (`ndi.ontology.OpenMINDS.REF`). IDs only |
+| `ndicloud` | [NDI Cloud](https://www.ndi-cloud.com) published datasets, e.g. `ndicloud:668b0539f13096e04f1feccd`, via the NDI Cloud API, anonymously (no credentials are sent; organisations and unpublished datasets read as not found). Name: the dataset name; definition: a short citation. IDs only |
 
 ## Key Concepts: ID (Node) vs. Name (Label)
 

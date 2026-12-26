@@ -12,7 +12,9 @@ classdef SWH < ndi.ontology
 %   when the SWHID carries an ';origin=' qualifier. A core SWHID (no
 %   qualifiers) does not say where it came from, and the public API has
 %   no lookup from an object to its origins, so its NAME is the core
-%   SWHID itself. The DEFINITION names the object type
+%   SWHID itself. Writers that want a readable name should therefore
+%   store the qualified SWHID (with ';origin=<repository URL>'), not the
+%   core one. The DEFINITION names the object type
 %   ('Software Heritage directory'). Lookup is by SWHID only.
 %
 %   Usage example:

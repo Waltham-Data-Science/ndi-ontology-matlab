@@ -13,7 +13,10 @@ classdef OpenMINDS < ndi.ontology
 %   instance is read from its JSON-LD file in the openMINDS_instances
 %   repository (instances/latest/terminologies/<terminology>/<name>.jsonld,
 %   or instances/latest/<folder>/<name>.jsonld for instances outside the
-%   terminologies, such as contentTypes and licenses) at REF. The NAME is
+%   terminologies, such as contentTypes and licenses) at the commit REF.
+%   REF is pinned to openMINDS_instances 3750716 (2026-10-21), the commit
+%   did-schema read its openminds terms at; to read a newer release, move
+%   REF (one constant) and re-run the tests. The NAME is
 %   the instance's 'name'; DEFINITION is its 'definition', else its
 %   'description'; SYNONYMS are its 'synonym' list. The file's @id must be
 %   the instance asked for. Lookup is by ID only (a name would need a
@@ -27,7 +30,9 @@ classdef OpenMINDS < ndi.ontology
 
     properties (Constant)
         RAW_URL = 'https://raw.githubusercontent.com/openMetadataInitiative/openMINDS_instances/';
-        REF = 'main';
+        % openMINDS_instances commit the instances are read at (did-schema read
+        % its openminds terms at 3750716). Move this one constant to update.
+        REF = '3750716764b9bec786c163be13b01570cf39500b';
         ID_BASE = 'https://openminds.om-i.org/instances/';
     end
 

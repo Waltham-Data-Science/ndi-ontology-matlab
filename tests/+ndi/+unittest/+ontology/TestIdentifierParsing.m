@@ -16,7 +16,8 @@ classdef TestIdentifierParsing < matlab.unittest.TestCase
     %     ...organizations?query=Brandeis University,
     %     the Software Heritage resolve API for a qualified and a core SWHID,
     %     Allen API structure queries for id 385 and 12345 (graph 1),
-    %     openMINDS_instances technique/calciumImaging and
+    %     openMINDS_instances (main; identical at the pinned 3750716)
+    %     technique/calciumImaging and
     %     contentTypes/application_vnd.spike2.sonpy.son,
     %     https://api.ndi-cloud.com/v1/datasets/668b0539f13096e04f1feccd.
 

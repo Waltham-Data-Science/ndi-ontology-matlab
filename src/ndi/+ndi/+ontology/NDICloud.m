@@ -6,13 +6,16 @@ classdef NDICloud < ndi.ontology
 %   dataset IDs.
 %
 %   The dataset record is read from the NDI Cloud API
-%   (https://api.ndi-cloud.com/v1/datasets/<id>) without signing in, so
-%   only published datasets are found. The NAME is the dataset's name;
-%   the DEFINITION is a short citation (contributors, year the dataset was
-%   created, 'NDI Cloud'), never the abstract (Jess Haley, 2026-12-26;
-%   ndi-ontology-matlab#23). The dataset's DOI is returned as a synonym.
-%   An organisation ID (also written ndicloud:<id>) is not readable
-%   without signing in, so it is reported as not found.
+%   (https://api.ndi-cloud.com/v1/datasets/<id>) anonymously. A lookup
+%   never sends the user's NDI Cloud credentials, so only published
+%   datasets are found: an unpublished dataset, and an organisation ID
+%   (also written ndicloud:<id>), are reported as not found. The NAME is
+%   the dataset's name; the DEFINITION is a short citation (contributors,
+%   year, 'NDI Cloud'), never the abstract (Jess Haley, 2026-12-26;
+%   ndi-ontology-matlab#23). The record has no publication date, so the
+%   year is the year of its 'createdAt' (the year its DataCite DOI gives
+%   as issued, for the dataset checked). The dataset's DOI is returned as
+%   a synonym.
 %
 %   Usage example:
 %       [id, name, ~, def] = ndi.ontology.lookup('ndicloud:668b0539f13096e04f1feccd');

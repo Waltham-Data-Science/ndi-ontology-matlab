@@ -430,7 +430,7 @@
     {
       "name": "OpenMINDS",
       "homepage": "https://openminds.om-i.org",
-      "api_url": "https://raw.githubusercontent.com/openMetadataInitiative/openMINDS_instances/main/instances/latest/"
+      "api_url": "https://raw.githubusercontent.com/openMetadataInitiative/openMINDS_instances/3750716764b9bec786c163be13b01570cf39500b/instances/latest/"
     },
     {
       "name": "NDICloud",
